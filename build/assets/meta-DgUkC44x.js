@@ -1,0 +1,1 @@
+import{K as s,j as n,L as i}from"./client-CxL-BOsY.js";const o=()=>{var e;const{seo:t}=s().props;return n.jsxs(i,{children:[n.jsx("title",{children:t==null?void 0:t.title}),n.jsx("meta",{name:"description",content:t==null?void 0:t.description}),n.jsx("meta",{name:"keywords",content:(e=t==null?void 0:t.keywords)==null?void 0:e.map(r=>r).join(", ")})]})};export{o as M};
